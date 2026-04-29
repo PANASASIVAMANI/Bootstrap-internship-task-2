@@ -1,3 +1,27 @@
-<header class="doc-header">
-    <h1>🚀 Internship Task – Bootstrap 5 UI Exploration & Page Design</h1>
-</header>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container animate-fade-up">
+            <a class="navbar-brand" href="index.html">
+                KeshavSoft
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link {{#if isHome}}active{{/if}}" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{#if isAbout}}active{{/if}}" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{#if isContact}}active{{/if}}" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="contact.html" class="btn btn-custom btn-sm px-4 py-2 shadow-sm">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>

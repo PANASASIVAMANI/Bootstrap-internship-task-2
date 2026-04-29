@@ -8,4 +8,13 @@ export default defineConfig({
       partialDirectory: resolve(__dirname, 'src/templates'),
     }),
   ],
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        about: resolve(__dirname, 'about.html'),
+        contact: resolve(__dirname, 'contact.html')
+      }
+    }
+  }
 });
